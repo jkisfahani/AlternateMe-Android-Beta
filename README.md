@@ -19,6 +19,15 @@ The current beta release includes:
 
 Visit the [Releases page](https://github.com/jkisfahani/AlternateMe-Android-Beta/releases) to download the latest Android beta APK.
 
+## Watch Alternate Me in Action
+
+See what you can create with Alternate Me in these short demonstrations:
+
+- [Short 1 – What If You Could Become Someone Else?](https://www.youtube.com/shorts/dO57DwN3P9o)
+- [Short 2 – Create Your Own Fantasy Character with AI](https://www.youtube.com/shorts/h_p8cEHTBsM)
+
+[Visit the Alternate Me Studio YouTube channel](https://www.youtube.com/@AlternateMeStudio) for more demonstrations and updates.
+
 ## Privacy Policy
 
 https://alternate-me-privacy.pages.dev/
